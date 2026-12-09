@@ -1,7 +1,6 @@
 # Hi, I'm Yejin 👋
 
 Computer Science student at **PUCPR** (Brazil), building backend systems and running machine learning experiments.
-I like figuring out *why* something works (or doesn't) and writing it down.
  📫 **Contact**: [yejinchung0913@gmail.com](mailto:yejinchung0913@gmail.com)
 
 ---
