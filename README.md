@@ -10,7 +10,7 @@ I like figuring out *why* something works (or doesn't) and writing it down.
 
 | Period | Role |
 |---|---|
-| Oct 2026 ~ present | ** Intern**, VIVO |
+| Oct 2026 ~ present | **Intern**, VIVO |
 | May 2026 ~ Sep 2026 | **Backend Developer Intern**, Nexum IOT |
 | Mar 2025 ~ Dec 2025 | **Exchange Student**, Sookmyung Women's University (South Korea) |
 | Sep 2023 ~ Aug 2024 | **Research Assistant**, PIBITI (MAI-DAI), PUCPR |
